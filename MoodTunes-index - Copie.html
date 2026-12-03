@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f1e9">
+  <title>MoodTunes — Music for the moment</title>
+  <link rel="stylesheet" href="MoodTunes-style.css">
+  <script src="MoodTunes-script.js" defer></script>
+</head>
+<body>
+  <header id="header" class="site-header">
+    <a class="brand" href="#" aria-label="MoodTunes, accueil">
+      <span class="brand-mark">m.</span>
+      <span>MOODTUNES</span>
+    </a>
+    <div class="header-actions">
+      <span class="edition-label">YOUR DAILY SOUNDTRACK</span>
+      <button id="theme-btn" class="theme-button" type="button" aria-label="Activer le mode nuit">☾ <span>Mode nuit</span></button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> MUSIC, MOOD &amp; MOMENTS</p>
+        <h1 id="hero-title">Every feeling<br>has a <em>sound.</em></h1>
+        <p id="subtitle">Dis-moi comment tu vas, je te fais une playlist !</p>
+        <p class="hero-note">Un instant pour soi. Quelques morceaux pour accompagner ce qui se passe à l'intérieur.</p>
+      </div>
+      <div class="hero-art" aria-label="Illustration abstraite de formes musicales" role="img">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-disc"><span>♪</span></div>
+        <span class="art-caption">VOL. 01&nbsp; / &nbsp;MOOD COLLECTION</span>
+      </div>
+    </section>
+
+    <section id="mood-selector" class="mood-section" aria-labelledby="mood-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">01 — CHECK IN WITH YOURSELF</p>
+          <h2 id="mood-heading">Comment tu te sens <em>aujourd'hui ?</em></h2>
+        </div>
+        <p class="section-aside">Choisis une humeur.<br>On s'occupe du reste.</p>
+      </div>
+      <div id="mood-buttons" class="mood-buttons" aria-label="Sélection de l'humeur"></div>
+    </section>
+
+    <section id="playlist-section" class="playlist-section hidden" aria-live="polite">
+      <div class="playlist-topline">
+        <p class="eyebrow">02 — YOUR PERSONAL MIX</p>
+        <span class="playlist-index">MOODTUNES / PLAYLIST</span>
+      </div>
+      <div class="playlist-heading">
+        <div>
+          <p class="playlist-kicker">MA SÉLECTION DU MOMENT</p>
+          <h2 id="playlist-title"></h2>
+        </div>
+        <div class="playlist-stamp" aria-hidden="true">MT<br><span>♪</span></div>
+      </div>
+      <div class="playlist-tools">
+        <label class="search-wrap">
+          <span aria-hidden="true">⌕</span>
+          <input type="text" id="search-input" placeholder="🔍 Rechercher une chanson..." aria-label="Rechercher une chanson dans la playlist">
+        </label>
+        <span class="track-note">A LITTLE MUSIC, A LITTLE MAGIC.</span>
+      </div>
+      <ul id="playlist" class="track-list" aria-label="Chansons de la playlist"></ul>
+    </section>
+
+    <section id="custom-section" class="custom-section" aria-labelledby="custom-heading">
+      <div class="custom-intro">
+        <p class="eyebrow">03 — MAKE IT YOURS</p>
+        <h2 id="custom-heading">Une chanson en tête ?<br><em>Ajoute-la.</em></h2>
+        <p>Ta playlist, tes découvertes, tes règles.</p>
+      </div>
+      <div class="add-panel">
+        <label for="song-input">TITRE — ARTISTE</label>
+        <div class="add-controls">
+          <input type="text" id="song-input" placeholder="Ex. Dreams — Fleetwood Mac" aria-label="Titre et artiste de la chanson à ajouter">
+          <button id="add-btn" type="button">Ajouter <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="form-hint">Sélectionne d'abord une humeur pour ajouter une chanson à sa playlist.</p>
+        <p id="feedback-msg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <a class="footer-brand" href="#">MOODTUNES<span>®</span></a>
+    <p>Fait pour les jours en toutes les couleurs.</p>
+    <p class="mood-counter">Tu as sélectionné <span id="mood-count">0</span> humeur(s) aujourd'hui.</p>
+  </footer>
+</body>
+</html>
